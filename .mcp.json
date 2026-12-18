@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alcoven": {
+      "type": "http",
+      "url": "https://app.alcoven.co/mcp"
+    }
+  }
+}

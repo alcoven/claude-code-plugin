@@ -1,0 +1,21 @@
+{
+  "name": "alcoven",
+  "version": "0.1.0",
+  "description": "Open your team's Alcoven project in Claude Code over remote MCP and keep decisions, documents, tasks, and notes on record under your name.",
+  "author": {
+    "name": "Deep Node Studios Yazılım ve Teknoloji Limited Şirketi (Alcoven)",
+    "email": "info@alcoven.co",
+    "url": "https://alcoven.co"
+  },
+  "homepage": "https://alcoven.co/connect",
+  "repository": "https://github.com/alcoven/claude-code-plugin",
+  "license": "MIT",
+  "keywords": [
+    "alcoven",
+    "mcp",
+    "project-memory",
+    "shared-memory",
+    "decisions",
+    "team-collaboration"
+  ]
+}
